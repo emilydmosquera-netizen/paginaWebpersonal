@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>¡Cuéntanos tu idea! | Emily Mosquera</title>
+    <link rel="icon" type="image/png" href="images/logo-oficial.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="encabezado-titulo">
+      <h1 class="text-center mb-0">¡Cuéntanos tu idea!</h1>
+    </header>
+
+    <div class="container-fluid">
+      <!-- CAJA 1: Barra superior / Marca personal -->
+      <div class="row">
+        <div class="col-12 caja1 d-flex align-items-center">
+          <nav class="navbar navbar-expand-md w-100 px-3 rounded-3">
+            <div class="container-fluid px-0">
+              <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#inicio" data-section="inicio">
+                <img src="images/logo-oficial.png" alt="Logo oficial de Emily Mosquera" class="brand-logo">
+                <span>Emily Mosquera</span>
+              </a>
+              <div class="d-flex gap-2 ms-auto flex-wrap">
+                <button type="button" class="btn btn-sm btn-outline-light" data-section="inicio">Inicio</button>
+                <button type="button" class="btn btn-sm btn-outline-light" data-section="perfil">Sobre mí</button>
+                <button type="button" class="btn btn-sm btn-light fw-semibold" data-section="contacto">Contacto</button>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+
+      <!-- FILA CENTRAL: CAJA 2 (Menú lateral) + CAJA 3 (Contenido principal) -->
+      <div class="row">
+        <div class="col-12 col-md-3 caja2">
+          <p class="menu-label">Menú del proyecto</p>
+          <div class="btn-group-vertical w-100" role="group" aria-label="Menú de fases de producción">
+            <div class="btn-group dropend" role="group">
+              <button type="button" class="btn btn-menu dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                Investigación
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#pdf-investigacion" data-section="pdf-investigacion">PDF investigación</a></li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn btn-menu" data-section="brief">Brief</button>
+            <button type="button" class="btn btn-menu" data-section="concepto">Creación de concepto</button>
+
+            <div class="btn-group dropend" role="group">
+              <button type="button" class="btn btn-menu dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                Producto
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#manual-marca" data-section="manual-marca">Manual de marca</a></li>
+                <li><a class="dropdown-item" href="#personaje" data-section="personaje">Diseño de personaje</a></li>
+                <li><a class="dropdown-item" href="#portafolio-web" data-section="portafolio-web">Portafolio web de diseñador</a></li>
+              </ul>
+            </div>
+
+            <div class="btn-group dropend" role="group">
+              <button type="button" class="btn btn-menu dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                Bocetos - Sketch
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#bocetos-iniciales" data-section="bocetos-iniciales">Bocetos iniciales</a></li>
+                <li><a class="dropdown-item" href="#boceto-final" data-section="boceto-final">Propuesta final</a></li>
+              </ul>
+            </div>
+
+            <div class="btn-group dropend" role="group">
+              <button type="button" class="btn btn-menu dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                Sobre mí
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#perfil" data-section="perfil">Perfil profesional</a></li>
+                <li><a class="dropdown-item" href="#contacto" data-section="contacto">Redes y contacto</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- CAJA 3: Área dinámica de contenido -->
+        <div class="col-12 col-md-9 caja3">
+          <main id="contenido-principal" class="panel-contenido">
+            <!-- Inicio / Presentación general -->
+            <section class="fase-seccion active" id="sec-inicio">
+              <div class="row align-items-center g-3 mb-4">
+                <div class="col-md-9">
+                  <span class="badge-fase">Marca personal | Diseñadora gráfica ✨</span>
+                  <h2>Crear, expresar y comunicar</h2>
+                  <p class="lead mb-0">
+                    Soy <strong>Emily Mosquera</strong>, diseñadora gráfica enfocada en identidad visual, ilustración
+                    y diseño editorial. Aquí documento cada fase de desarrollo de mi marca personal.
+                  </p>
+                </div>
+                <div class="col-md-3 text-center text-md-end">
+                  <img src="images/inicio-personaje.png" alt="Personaje ilustrado de Emily Mosquera saludando" class="img-fluid personaje-inicio">
+                </div>
+              </div>
+
+              <div class="row g-3 mt-1">
+                <div class="col-sm-6 col-lg-4">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/card-investigacion.png" class="card-img-top" alt="Ilustración de investigación y referentes de diseño">
+                    <div class="card-body d-flex flex-column">
+                      <h3 class="h6 fw-bold">PDF Investigación</h3>
+                      <p class="small text-muted mb-3">Análisis de 5 referentes internacionales de diseño y branding.</p>
+                      <button type="button" class="btn btn-sm btn-accent mt-auto align-self-start" data-section="pdf-investigacion">Ver investigación</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/card-brief.png" class="card-img-top" alt="Ilustración de brief de marca y bocetos">
+                    <div class="card-body d-flex flex-column">
+                      <h3 class="h6 fw-bold">Brief de Marca</h3>
+                      <p class="small text-muted mb-3">Objetivos, público objetivo, identidad retro orgánica y valores.</p>
+                      <button type="button" class="btn btn-sm btn-accent mt-auto align-self-start" data-section="brief">Ver brief</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/card-portafolio.png" class="card-img-top" alt="Ilustración del portafolio web de Emily Mosquera">
+                    <div class="card-body d-flex flex-column">
+                      <h3 class="h6 fw-bold">Portafolio Web</h3>
+                      <p class="small text-muted mb-3">Maquetación responsiva y presentación de productos finales.</p>
+                      <button type="button" class="btn btn-sm btn-accent mt-auto align-self-start" data-section="portafolio-web">Ver productos</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- PDF Investigación (conectado a Investigacion/diseñadores.pdf) -->
+            <section class="fase-seccion" id="sec-pdf-investigacion">
+              <span class="badge-fase">Fase 1 · Investigación</span>
+              <h2>PDF de investigación: Referentes de diseño</h2>
+              <p>
+                Documento de investigación sobre referentes clave en identidad visual, tipografía experimental,
+                dirección de arte y branding.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <a class="btn btn-accent" href="Investigacion/disen%CC%83adores.pdf" target="_blank" rel="noopener noreferrer">
+                  Abrir PDF en nueva pestaña
+                </a>
+                <a class="btn btn-azul" href="Investigacion/disen%CC%83adores.pdf" download="disenadores.pdf">
+                  Descargar PDF
+                </a>
+              </div>
+
+              <div class="bloque-info">
+                <iframe
+                  class="visor-pdf"
+                  src="Investigacion/disen%CC%83adores.pdf"
+                  title="Documento PDF de investigación de diseñadores">
+                </iframe>
+              </div>
+            </section>
+
+            <!-- Brief (conectado a brief/Brief.pdf) -->
+            <section class="fase-seccion" id="sec-brief">
+              <span class="badge-fase">Fase 2 · Estrategia</span>
+              <h2>Marca personal – Emily</h2>
+              <ul class="lista-datos">
+                <li><strong>Objetivo general:</strong> Construir una marca personal que refleje mi identidad como diseñadora gráfica, destacando mi creatividad, sensibilidad artística y capacidad para transformar ideas en propuestas visuales originales y auténticas.</li>
+                <li><strong>Público objetivo:</strong> Emprendedores, pequeñas empresas, marcas y personas que buscan transmitir sus ideas y personalidad a través de diseños creativos, estéticos y personalizados.</li>
+                <li><strong>Servicios principales:</strong> Diseño de identidad visual, ilustración y diseño editorial, creando piezas gráficas que comuniquen y conecten con las personas.</li>
+                <li><strong>Esencia de marca:</strong> Creatividad, arte y expresión visual.</li>
+                <li><strong>Personalidad de marca:</strong> Creativa, artística, auténtica, innovadora y expresiva.</li>
+                <li><strong>Estilo visual:</strong> Una combinación de elementos artísticos y contemporáneos, con composiciones originales, exploración tipográfica y una identidad visual que refleje mi manera de ver y expresar el diseño.</li>
+              </ul>
+
+              <div class="bloque-info">
+                <h3 class="h6 fw-bold mb-2">Concepto de marca</h3>
+                <p class="mb-0">Diseñar es mi forma de expresar ideas, contar historias y convertir la creatividad en experiencias visuales.</p>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mt-3 mb-3">
+                <a class="btn btn-accent" href="brief/Brief.pdf" target="_blank" rel="noopener noreferrer">Abrir Brief completo (PDF)</a>
+                <a class="btn btn-azul" href="brief/Brief.pdf" download="Brief-Emily-Mosquera.pdf">Descargar Brief.pdf</a>
+              </div>
+
+              <div class="bloque-info">
+                <iframe
+                  class="visor-pdf"
+                  src="brief/Brief.pdf"
+                  title="Brief de marca personal Emily Mosquera">
+                </iframe>
+              </div>
+            </section>
+
+            <!-- Creación de concepto -->
+            <section class="fase-seccion" id="sec-concepto">
+              <span class="badge-fase">Fase 3 · Ideación</span>
+              <h2>Creación de concepto</h2>
+              <p>
+                La marca se inspira en la creatividad y la expresión artística, integrando elementos retro,
+                formas orgánicas y detalles gráficos que transmiten originalidad y personalidad.
+              </p>
+              <div class="row g-3 mt-1">
+                <div class="col-md-6">
+                  <div class="bloque-info h-100">
+                    <h3 class="h6 fw-bold">Estilo y elementos gráficos</h3>
+                    <p class="mb-2">Estilo gráfico <strong>retro y orgánico</strong> con logotipo tipográfico acompañado de un símbolo.</p>
+                    <p class="mb-0">Uso de <strong>destellos, curvas y formas decorativas</strong> con tipografía orgánica y fluida.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bloque-info h-100">
+                    <h3 class="h6 fw-bold">Paleta cromática de la marca</h3>
+                    <div class="d-flex flex-wrap gap-2 mt-2">
+                      <span class="chip-paleta"><span class="muestra-color" style="background:#6e1423;"></span>Vinotinto</span>
+                      <span class="chip-paleta"><span class="muestra-color" style="background:#f5efe6;"></span>Beige</span>
+                      <span class="chip-paleta"><span class="muestra-color" style="background:#16243b;"></span>Azul oscuro</span>
+                      <span class="chip-paleta"><span class="muestra-color" style="background:#ffffff;"></span>Blanco</span>
+                      <span class="chip-paleta"><span class="muestra-color" style="background:#181616;"></span>Negro</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Manual de marca (conectado a producto/MANUAL_DE_MARCA_Emilypdf.pdf) -->
+            <section class="fase-seccion" id="sec-manual-marca">
+              <span class="badge-fase">Fase 4 · Producto</span>
+              <h2>Manual de marca — Emily Mosquera</h2>
+              <p>Guía de construcción del logotipo tipográfico con símbolo, paleta cromática y aplicaciones (papelería, tarjetas, redes y piezas publicitarias).</p>
+
+              <div class="d-flex flex-wrap gap-2 mt-3 mb-3">
+                <a class="btn btn-accent" href="producto/MANUAL_DE_MARCA_Emilypdf.pdf" target="_blank" rel="noopener noreferrer">Abrir Manual de marca (PDF)</a>
+                <a class="btn btn-azul" href="producto/MANUAL_DE_MARCA_Emilypdf.pdf" download="MANUAL_DE_MARCA_Emily.pdf">Descargar Manual de marca</a>
+              </div>
+
+              <div class="bloque-info">
+                <iframe
+                  class="visor-pdf"
+                  src="producto/MANUAL_DE_MARCA_Emilypdf.pdf"
+                  title="Manual de marca personal Emily Mosquera">
+                </iframe>
+              </div>
+            </section>
+
+            <!-- Diseño de personaje (conectado a producto/PERSONAJE.pdf) -->
+            <section class="fase-seccion" id="sec-personaje">
+              <span class="badge-fase">Fase 4 · Producto</span>
+              <h2>Diseño de personaje</h2>
+              <p>Exploración ilustrativa de personaje alineada al estilo retro y orgánico de la marca personal.</p>
+
+              <div class="d-flex flex-wrap gap-2 mt-3 mb-3">
+                <a class="btn btn-accent" href="producto/PERSONAJE.pdf" target="_blank" rel="noopener noreferrer">Abrir Diseño de personaje (PDF)</a>
+                <a class="btn btn-azul" href="producto/PERSONAJE.pdf" download="PERSONAJE_Emily.pdf">Descargar Diseño de personaje</a>
+              </div>
+
+              <div class="bloque-info">
+                <iframe
+                  class="visor-pdf"
+                  src="producto/PERSONAJE.pdf"
+                  title="Diseño de personaje Emily Mosquera">
+                </iframe>
+              </div>
+            </section>
+
+            <!-- Portafolio web de diseñador (conectado a producto/PORTAFOLIO.pdf) -->
+            <section class="fase-seccion" id="sec-portafolio-web">
+              <span class="badge-fase">Fase 4 · Producto</span>
+              <h2>Portafolio web de diseñador</h2>
+
+              <div class="d-flex flex-wrap gap-2 mt-3 mb-3">
+                <a class="btn btn-accent" href="producto/PORTAFOLIO.pdf" target="_blank" rel="noopener noreferrer">Abrir Portafolio (PDF)</a>
+                <a class="btn btn-azul" href="producto/PORTAFOLIO.pdf" download="PORTAFOLIO_Emily.pdf">Descargar Portafolio</a>
+              </div>
+
+              <div class="bloque-info">
+                <iframe
+                  class="visor-pdf"
+                  src="producto/PORTAFOLIO.pdf"
+                  title="Portafolio web de diseñador Emily Mosquera">
+                </iframe>
+              </div>
+            </section>
+
+            
+<!-- Bocetos iniciales -->
+<section class="fase-seccion" id="sec-bocetos-iniciales">
+  <span class="badge-fase">Fase 5 · Bocetos - Sketch</span>
+  <h2>Bocetos iniciales</h2>
+  <p>Primeros trazos a mano alzada y exploración rápida de destellos, curvas y formas orgánicas.</p>
+
+  <div class="bloque-info">
+    <iframe 
+      src="images/Bocetos%20iniciales.pdf"
+      width="100%"
+      height="600px"
+      style="border: none;">
+    </iframe>
+  </div>
+</section>
+
+            
+<!-- Propuesta final -->
+<section class="fase-seccion" id="sec-boceto-final">
+  <span class="badge-fase">Fase 5 · Bocetos - Sketch</span>
+  <h2>Propuesta final</h2>
+  <p>Refinamiento del boceto seleccionado previo a la vectorización y digitalización definitiva.</p>
+
+  <div class="bloque-info">
+    <iframe
+      src="images/PROPUESTA%20FINAL.pdf"
+      width="100%"
+      height="600"
+      title="Propuesta final"
+      style="border: none;">
+    </iframe>
+  </div>
+</section>
+
+
+            <!-- Perfil / Sobre mí -->
+            <section class="fase-seccion" id="sec-perfil">
+              <span class="badge-fase">Sobre mí</span>
+              <h2>Emily Mosquera</h2>
+              <div class="row g-4 align-items-center mt-1">
+                <div class="col-sm-4">
+                  <img src="images/perfil.png" alt="Personaje e identidad de Emily Mosquera" class="img-fluid rounded-4 border">
+                </div>
+                <div class="col-sm-8">
+                  <p>
+                    Diseñadora gráfica enfocada en desarrollar propuestas visuales auténticas que comunican ideas y emociones
+                    mediante la creatividad, la ilustración y el diseño editorial.
+                  </p>
+                  <p class="mb-2">
+                    <strong>Valores:</strong> Creatividad, originalidad, autenticidad, compromiso, expresión artística y pasión.
+                  </p>
+                  <p class="mb-0">
+                    <strong>Servicios:</strong> Diseño de identidad visual, ilustración y diseño editorial.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Contacto -->
+            <section class="fase-seccion" id="sec-contacto">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-8">
+                  <span class="badge-fase">Contacto</span>
+                  <h2>Hablemos de tu proyecto</h2>
+                  <p>¿Buscas soluciones gráficas creativas y personalizadas? Escríbeme o visita mis redes:</p>
+                  <ul class="lista-datos">
+                    <li><strong>Correo:</strong> <a href="mailto:emilyd.mosquera@gmail.com">emilyd.mosquera@gmail.com</a></li>
+                    <li><strong>GitHub:</strong> <a href="https://github.com/emilydmosquera-netizen" target="_blank" rel="noopener noreferrer">github.com/emilydmosquera-netizen</a></li>
+                    <li><strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">@emilymosquera</a></li>
+                  </ul>
+                </div>
+                <div class="col-lg-4 text-center">
+                  <img
+                    src="images/contacto-personaje.png"
+                    alt="Personaje de Emily Mosquera saludando con un sobre"
+                    class="img-fluid img-contacto-personaje">
+                </div>
+              </div>
+            </section>
+          </main>
+        </div>
+
+        <!-- CAJA 4: Pie de página -->
+        <div class="col-12 caja4 d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 px-4">
+          <div class="d-flex align-items-center gap-2">
+            <img src="images/logo-oficial.png" alt="Logo Emily Mosquera" class="footer-logo">
+            <p class="mb-0 fw-semibold">&copy; 2026 Emily Mosquera — Diseñadora gráfica</p>
+          </div>
+          <div class="d-flex gap-3">
+            <a href="mailto:emilyd.mosquera@gmail.com">Correo</a>
+            <a href="https://github.com/emilydmosquera-netizen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
