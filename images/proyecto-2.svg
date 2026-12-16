@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f5efe6"/>
+  <rect x="90" y="85" width="620" height="360" rx="24" fill="#ffffff" stroke="#dfd5c8" stroke-width="4"/>
+  <rect x="90" y="85" width="620" height="58" rx="24" fill="#16243b"/>
+  <rect x="130" y="175" width="160" height="230" rx="16" fill="#6e1423"/>
+  <rect x="320" y="185" width="340" height="32" rx="10" fill="#181616"/>
+  <rect x="320" y="235" width="280" height="22" rx="8" fill="#544d49"/>
+  <rect x="320" y="275" width="310" height="22" rx="8" fill="#dfd5c8"/>
+  <rect x="320" y="330" width="150" height="44" rx="22" fill="#6e1423"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="600" fill="#16243b">Portafolio Web de Diseñador</text>
+</svg>

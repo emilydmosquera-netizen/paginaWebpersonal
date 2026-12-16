@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#16243b"/>
+  <circle cx="240" cy="240" r="130" fill="#6e1423"/>
+  <circle cx="530" cy="280" r="105" fill="#f5efe6" opacity="0.92"/>
+  <path d="M580 120 L592 150 L622 162 L592 174 L580 204 L568 174 L538 162 L568 150 Z" fill="#f5efe6"/>
+  <text x="400" y="510" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="28" font-weight="600" fill="#f5efe6">Diseño de Personaje &amp; Bocetos</text>
+</svg>
